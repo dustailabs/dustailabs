@@ -1,0 +1,18 @@
+<svg width="1280" height="260" viewBox="0 0 1280 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dust AI Labs — AI engineering consultancy">
+  <rect width="1280" height="260" fill="#0B1220"/>
+  <rect x="0.5" y="0.5" width="1279" height="259" fill="none" stroke="#26334D"/>
+
+  <g transform="translate(860,50)">
+    <line x1="0" y1="20" x2="340" y2="20" stroke="#26334D" stroke-width="2"/>
+    <circle cx="0" cy="20" r="7" fill="#5EEAD4"/>
+    <circle cx="170" cy="20" r="7" fill="#FFB454"/>
+    <circle cx="340" cy="20" r="7" fill="#5EEAD4"/>
+    <text x="0" y="50" fill="#8C9AB5" font-family="Courier New, monospace" font-size="13">agentic</text>
+    <text x="150" y="50" fill="#8C9AB5" font-family="Courier New, monospace" font-size="13">rag</text>
+    <text x="290" y="50" fill="#8C9AB5" font-family="Courier New, monospace" font-size="13">mlops</text>
+  </g>
+
+  <text x="80" y="115" fill="#E8ECF1" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="700">Dust AI Labs</text>
+  <text x="80" y="155" fill="#8C9AB5" font-family="Helvetica, Arial, sans-serif" font-size="20">AI engineering consultancy — agentic systems · RAG · LLM integration · MLOps</text>
+  <text x="80" y="200" fill="#5EEAD4" font-family="Courier New, monospace" font-size="14">10+ years shipping to production · remote-first · discovery response within 24h</text>
+</svg>
